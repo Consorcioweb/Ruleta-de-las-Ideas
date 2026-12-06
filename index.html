@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#041312">
+  <meta name="description" content="La Ruleta de las Ideas de Consorcioweb: gira y descubre una página de nuestro universo digital.">
+  <title>La Ruleta de las Ideas | Consorcioweb</title>
+
+  <!-- El logo LogoCW.png debe estar en la MISMA carpeta que este index.html. -->
+  <link rel="icon" type="image/png" href="LogoCW.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#ruleta-principal">Saltar a la ruleta</a>
+
+  <!-- Ambiente decorativo: luces y textura de salón de casino. -->
+  <div class="ambient" aria-hidden="true">
+    <span class="ambient__glow ambient__glow--gold"></span>
+    <span class="ambient__glow ambient__glow--emerald"></span>
+    <span class="ambient__glow ambient__glow--wine"></span>
+    <span class="ambient__grain"></span>
+  </div>
+
+  <div class="page">
+    <header class="site-header">
+      <div class="brand">
+        <div class="brand__logo">
+          <!-- LOGO OFICIAL: debe colocarse junto al index.html con el nombre LogoCW.png. -->
+          <img
+            src="LogoCW.png"
+            alt="Logotipo de Consorcioweb"
+            width="719"
+            height="620"
+            decoding="async"
+          >
+        </div>
+        <div class="brand__copy">
+          <p class="eyebrow">Consorcioweb presenta</p>
+          <h1>La Ruleta de las <em>Ideas</em></h1>
+        </div>
+      </div>
+
+      <div class="header-chip" aria-label="Doce proyectos disponibles">
+        <span class="header-chip__dot" aria-hidden="true"></span>
+        <span><strong>12</strong> proyectos por descubrir</span>
+      </div>
+    </header>
+
+    <main class="layout">
+      <!-- ================= RULETA ================= -->
+      <section class="roulette-panel" aria-label="Ruleta de proyectos de Consorcioweb">
+        <div class="roulette-panel__bar">
+          <span class="roulette-panel__label">
+            <span class="roulette-panel__spark" aria-hidden="true"></span>
+            Ruleta oficial
+          </span>
+          <span class="roulette-panel__live">
+            <span aria-hidden="true"></span>
+            Lista para girar
+          </span>
+        </div>
+
+        <div class="wheel-stage" id="ruleta-principal">
+          <div
+            class="wheel-shell"
+            id="ruleta"
+            role="group"
+            aria-label="Ruleta de doce proyectos de Consorcioweb"
+          >
+            <canvas
+              id="ruleta-canvas"
+              role="img"
+              aria-label="Ruleta de casino con doce sectores que representan proyectos de Consorcioweb"
+            >
+              Tu navegador no permite dibujar la ruleta. Puedes usar el botón «Girar la ruleta» para elegir un proyecto.
+            </canvas>
+
+            <!-- Puntero fijo de la ruleta, siempre en la posición superior. -->
+            <div class="wheel-pointer" id="puntero" aria-hidden="true">
+              <svg viewBox="0 0 76 108" role="presentation" focusable="false">
+                <defs>
+                  <linearGradient id="pointerGold" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0" stop-color="#fff6c9"></stop>
+                    <stop offset=".3" stop-color="#f6d57a"></stop>
+                    <stop offset=".52" stop-color="#b78122"></stop>
+                    <stop offset=".74" stop-color="#ffe9a2"></stop>
+                    <stop offset="1" stop-color="#8d5a0f"></stop>
+                  </linearGradient>
+                  <radialGradient id="pointerGem" cx="35%" cy="30%" r="75%">
+                    <stop offset="0" stop-color="#ffd8ce"></stop>
+                    <stop offset=".3" stop-color="#e24848"></stop>
+                    <stop offset=".72" stop-color="#8e0e1f"></stop>
+                    <stop offset="1" stop-color="#4d0712"></stop>
+                  </radialGradient>
+                  <filter id="pointerShadow" x="-50%" y="-30%" width="200%" height="190%">
+                    <feDropShadow dx="0" dy="5" stdDeviation="4" flood-color="#000000" flood-opacity=".6"></feDropShadow>
+                  </filter>
+                </defs>
+                <g filter="url(#pointerShadow)">
+                  <path d="M38 6C50.5 6 58 15.7 58 27.2c0 13.7-13.2 27.1-20 68.8C31.2 54.3 18 40.9 18 27.2 18 15.7 25.5 6 38 6Z" fill="url(#pointerGold)" stroke="#5d3b08" stroke-width="2.2"></path>
+                  <path d="M38 11.6c8.6 0 13.9 7 13.9 15.5 0 10.6-8.5 21-13.9 45.9-5.4-24.9-13.9-35.3-13.9-45.9 0-8.5 5.3-15.5 13.9-15.5Z" fill="#172723" opacity=".42"></path>
+                  <circle cx="38" cy="27" r="11.2" fill="url(#pointerGem)" stroke="#f7de92" stroke-width="2"></circle>
+                  <circle cx="34.2" cy="23.2" r="3" fill="#ffffff" opacity=".55"></circle>
+                  <path d="M28 82.4 38 101l10-18.6c-5.8 3.1-14.2 3.1-20 0Z" fill="#ffefb1" opacity=".55"></path>
+                </g>
+              </svg>
+            </div>
+
+            <!-- Botón central: la ruleta también se puede girar desde aquí. -->
+            <button
+              class="hub"
+              id="boton-centro"
+              type="button"
+              aria-label="Girar la ruleta"
+            >
+              <span class="hub__ring" aria-hidden="true"></span>
+              <span class="hub__kicker">Toca para</span>
+              <span class="hub__label" id="hub-label">Girar</span>
+              <span class="hub__arrow" aria-hidden="true">↻</span>
+            </button>
+          </div>
+
+          <p class="wheel-hint" id="pista-ruleta">
+            <span class="wheel-hint__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" focusable="false"><path d="M12 3v3m0 12v3M3 12h3m12 0h3M5.6 5.6l2.1 2.1m8.6 8.6 2.1 2.1m0-12.8-2.1 2.1m-8.6 8.6-2.1 2.1" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><circle cx="12" cy="12" r="3.4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
+            </span>
+            Haz clic en la ruleta o pulsa «Girar la ruleta»
+          </p>
+        </div>
+      </section>
+
+      <!-- ================= PANEL DE CONTROL ================= -->
+      <aside class="control-panel" aria-labelledby="panel-title">
+        <div class="control-panel__top">
+          <p class="eyebrow">Selección aleatoria</p>
+          <h2 id="panel-title">Deja que la suerte te <em>sorprenda.</em></h2>
+          <p class="control-panel__lede">
+            Doce experiencias creadas por Consorcioweb. Un giro y la próxima página que visitarás será una pequeña sorpresa.
+          </p>
+        </div>
+
+        <div class="status" id="estado" role="status" aria-live="polite">
+          <span class="status__dot" aria-hidden="true"></span>
+          <span class="status__text" id="estado-texto">La ruleta está lista. ¡Mira el proyecto!</span>
+        </div>
+
+        <div class="result" id="resultado" hidden>
+          <div class="result__halo" aria-hidden="true"></div>
+          <p class="result__kicker">Destino seleccionado</p>
+          <h3 class="result__name" id="resultado-nombre"></h3>
+          <p class="result__domain" id="resultado-dominio"></p>
+
+          <!-- Navegación en una pestaña NUEVA (target="_blank").
+               Si prefieres abrirla en la misma pestaña, cambia target="_blank"
+               por target="_self" y retira rel="noopener noreferrer". -->
+          <a
+            class="result__cta"
+            id="abrir-pagina"
+            href="#"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Esta página fue seleccionado para ti
+          </a>
+
+          <p class="result__again">Si no te llama la atención, gira nuevamente</p>
+          <span class="result__sparkles" id="destellos" aria-hidden="true"></span>
+        </div>
+
+        <button class="spin-button" id="boton-girar" type="button">
+          <span class="spin-button__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" focusable="false">
+              <path d="M20 11a8 8 0 1 0-2.2 6.6M20 5v6h-6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </span>
+          <span class="spin-button__text" id="texto-girar">Girar la ruleta</span>
+          <span class="spin-button__shine" aria-hidden="true"></span>
+        </button>
+
+        <div class="control-panel__meta">
+          <span><span class="meta-dot" aria-hidden="true"></span>El sonido se activa al girar</span>
+          <span class="control-panel__meta-sep" aria-hidden="true"></span>
+          <span>Sin instalaciones</span>
+        </div>
+      </aside>
+    </main>
+
+    <!-- Lista horizontal con acceso directo a cada página. -->
+    <section class="destination-browser" aria-labelledby="catalogo-titulo">
+      <div class="destination-browser__head">
+        <div>
+          <p class="eyebrow">Acceso directo</p>
+          <h2 id="catalogo-titulo">Elige tu destino <em>sin girar.</em></h2>
+        </div>
+        <p class="destination-browser__intro">
+          Recorre todas las páginas con las flechas laterales y pulsa la que quieras seleccionar.
+        </p>
+      </div>
+
+      <div class="destination-browser__rail">
+        <button
+          class="rail-arrow rail-arrow--prev"
+          id="catalogo-anterior"
+          type="button"
+          aria-label="Ver páginas anteriores"
+          aria-controls="catalogo-paginas"
+          disabled
+        >
+          <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+            <path d="m15 5-7 7 7 7" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </button>
+
+        <div class="destination-browser__viewport">
+          <div
+            class="destination-browser__track"
+            id="catalogo-paginas"
+            tabindex="0"
+            aria-label="Lista horizontal de páginas de Consorcioweb para seleccionar directamente"
+          ></div>
+        </div>
+
+        <button
+          class="rail-arrow rail-arrow--next"
+          id="catalogo-siguiente"
+          type="button"
+          aria-label="Ver páginas siguientes"
+          aria-controls="catalogo-paginas"
+        >
+          <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+            <path d="m9 5 7 7-7 7" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </button>
+      </div>
+
+      <div class="destination-browser__foot">
+        <p class="destination-browser__hint">
+          <span aria-hidden="true">✦</span>
+          Pulsa una tarjeta para seleccionar esa página directamente.
+        </p>
+        <p class="destination-browser__swipe">Desliza o usa las flechas</p>
+      </div>
+    </section>
+
+    <!-- El requisito pide 15 cm de ancho, pero el valor CSS explícito indicado
+         en el encargo es width: 8cm; height: 1cm;. Se respeta ese valor literal. -->
+    <div class="footer-wrap">
+      <footer class="site-footer" aria-label="Créditos de Consorcioweb">
+        <span class="site-footer__text">Creado por Consorcioweb</span>
+        <span class="site-footer__wave site-footer__wave--one" aria-hidden="true"></span>
+        <span class="site-footer__wave site-footer__wave--two" aria-hidden="true"></span>
+      </footer>
+    </div>
+  </div>
+
+  <noscript>
+    <div class="noscript">
+      Activa JavaScript para girar la ruleta y descubrir tu próxima página de Consorcioweb.
+    </div>
+  </noscript>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
