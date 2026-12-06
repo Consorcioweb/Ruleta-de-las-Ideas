@@ -30,10 +30,11 @@ No usa frameworks, CDN ni instalaciones externas.
 
 ## Acceso directo horizontal
 
-Debajo de la ruleta hay una lista horizontal con todas las páginas. Las flechas
-laterales desplazan el carrusel y, al pulsar una tarjeta, esa página se selecciona
-directamente (sin girar). La ruleta se alinea con el sector elegido y aparece el
-botón para abrir la página.
+Debajo de la ruleta hay una lista horizontal con las 15 páginas de los
+repositorios públicos de Consorcioweb. Las flechas laterales desplazan el
+carrusel y, al pulsar una tarjeta, esa página se selecciona directamente (sin
+girar). La ruleta se alinea con el sector elegido y aparece el botón para abrir
+la página.
 
 ## Personalización
 

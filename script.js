@@ -25,6 +25,7 @@ const CONFIGURACION = {
   coloresSectores: ["#76192c", "#0c2b26"],
 
   // Lista de sectores. Edita nombre, etiqueta y URL libremente.
+  // Lista sincronizada con los repositorios públicos de Consorcioweb (15).
   sectores: [
     {
       nombre: "365 Frases",
@@ -57,6 +58,11 @@ const CONFIGURACION = {
       url: "https://consorcioweb.github.io/Ley-Delitos-Informaticos/"
     },
     {
+      nombre: "Ley de Delitos Informáticos · nueva versión",
+      etiqueta: "Delitos v2",
+      url: "https://consorcioweb.github.io/leydelitos/"
+    },
+    {
       nombre: "Azar Video",
       etiqueta: "Azar Video",
       url: "https://consorcioweb.github.io/Azar-Video/"
@@ -78,14 +84,25 @@ const CONFIGURACION = {
       url: "https://github.com/Consorcioweb/App-Moto-Taller"
     },
     {
-      nombre: "Perfil de Consorcioweb",
-      etiqueta: "Perfil",
+      nombre: "App Taller Moto",
+      etiqueta: "Taller Moto",
+      // Este proyecto no tiene una portada publicada en Pages; se enlaza su repositorio.
+      url: "https://github.com/Consorcioweb/App-Taller-Moto"
+    },
+    {
+      nombre: "Perfil de MercadoLibre Venezuela",
+      etiqueta: "Perfil ML",
       url: "https://consorcioweb.github.io/perfil/"
     },
     {
-      nombre: "Consorcioweb Web",
+      nombre: "Consorcioweb Web · sitio en construcción",
       etiqueta: "Web",
       url: "https://consorcioweb.github.io/Web/"
+    },
+    {
+      nombre: "La Ruleta de las Ideas",
+      etiqueta: "Ruleta CW",
+      url: "https://consorcioweb.github.io/Ruleta-de-las-Ideas/"
     }
   ]
 };
@@ -619,9 +636,12 @@ function dibujarRuleta(angulo) {
   contexto.stroke();
 
   /* --- Etiquetas y números de cada sector --- */
-  const fuenteEtiqueta = `700 ${Math.max(10, R * 0.041)}px "Trebuchet MS", "Segoe UI", sans-serif`;
+  // Con más de doce sectores reducimos ligeramente la tipografía para que
+  // los nombres sigan cabiendo dentro de cada cuña.
+  const factorEtiqueta = TOTAL_SECTORES > 12 ? 0.036 : 0.041;
+  const fuenteEtiqueta = `700 ${Math.max(8.5, R * factorEtiqueta)}px "Trebuchet MS", "Segoe UI", sans-serif`;
   const fuenteNumero = `700 ${Math.max(9, R * 0.034)}px Georgia, "Times New Roman", serif`;
-  const anchoMaximoEtiqueta = R * 0.285;
+  const anchoMaximoEtiqueta = Math.min(R * 0.285, ANGULO_SECTOR * rEtiquetas * 0.86);
 
   for (let i = 0; i < TOTAL_SECTORES; i += 1) {
     const centro = angulo + i * ANGULO_SECTOR + ANGULO_SECTOR / 2;
