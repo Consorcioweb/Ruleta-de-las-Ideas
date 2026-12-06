@@ -3,6 +3,11 @@
 Aplicación web de una sola página, hecha con HTML, CSS y JavaScript vanilla.
 No usa frameworks, CDN ni instalaciones externas.
 
+## Publicación
+
+- Repositorio: https://github.com/Consorcioweb/Ruleta-de-las-Ideas
+- Sitio en GitHub Pages: https://consorcioweb.github.io/Ruleta-de-las-Ideas/
+
 ## Cómo abrirla
 
 1. Abre la carpeta **Directorio App**.
