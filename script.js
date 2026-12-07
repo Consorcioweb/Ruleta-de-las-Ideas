@@ -25,7 +25,7 @@ const CONFIGURACION = {
   coloresSectores: ["#76192c", "#0c2b26"],
 
   // Lista de sectores. Edita nombre, etiqueta y URL libremente.
-  // Lista sincronizada con los repositorios públicos de Consorcioweb (15).
+  // Lista sincronizada con los repositorios públicos de Consorcioweb (13).
   sectores: [
     {
       nombre: "365 Frases",
@@ -76,18 +76,6 @@ const CONFIGURACION = {
       nombre: "Pablo Chalakani",
       etiqueta: "Chalakani",
       url: "https://consorcioweb.github.io/pablo-chalakani/"
-    },
-    {
-      nombre: "App Moto Taller",
-      etiqueta: "Moto Taller",
-      // Este proyecto no tiene una portada publicada en Pages; se enlaza su repositorio.
-      url: "https://github.com/Consorcioweb/App-Moto-Taller"
-    },
-    {
-      nombre: "App Taller Moto",
-      etiqueta: "Taller Moto",
-      // Este proyecto no tiene una portada publicada en Pages; se enlaza su repositorio.
-      url: "https://github.com/Consorcioweb/App-Taller-Moto"
     },
     {
       nombre: "Perfil de MercadoLibre Venezuela",
