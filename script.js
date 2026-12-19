@@ -90,7 +90,7 @@ const CONFIGURACION = {
     {
       nombre: "La Ruleta de las Ideas",
       etiqueta: "Ruleta CW",
-      url: "https://consorcioweb.github.io/Ruleta-de-las-Ideas/"
+      url: "https://portafolio.tu.ia.ve/"
     }
   ]
 };

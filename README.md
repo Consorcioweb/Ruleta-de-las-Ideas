@@ -5,8 +5,12 @@ No usa frameworks, CDN ni instalaciones externas.
 
 ## Publicación
 
+- Sitio: https://portafolio.tu.ia.ve/
 - Repositorio: https://github.com/Consorcioweb/Ruleta-de-las-Ideas
-- Sitio en GitHub Pages: https://consorcioweb.github.io/Ruleta-de-las-Ideas/
+- URL de GitHub Pages: https://consorcioweb.github.io/Ruleta-de-las-Ideas/ (redirige al dominio personalizado)
+
+El archivo `CNAME` contiene `portafolio.tu.ia.ve`. El subdominio está apuntado a
+GitHub Pages desde Cloudflare.
 
 ## Cómo abrirla
 
@@ -27,6 +31,7 @@ No usa frameworks, CDN ni instalaciones externas.
 - `styles.css`: diseño completo, responsive y efecto de agua del pie.
 - `script.js`: configuración, dibujo de la ruleta, animación, sonido y selección.
 - `LogoCW.png`: logo oficial. Debe permanecer junto a `index.html`.
+- `CNAME`: dominio personalizado de GitHub Pages (`portafolio.tu.ia.ve`).
 
 ## Acceso directo horizontal
 
