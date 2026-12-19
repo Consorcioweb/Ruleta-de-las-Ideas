@@ -7,10 +7,10 @@ No usa frameworks, CDN ni instalaciones externas.
 
 - Sitio: https://portafolio.tu.ia.ve/
 - Repositorio: https://github.com/Consorcioweb/Ruleta-de-las-Ideas
-- URL de GitHub Pages: https://consorcioweb.github.io/Ruleta-de-las-Ideas/ (redirige al dominio personalizado)
 
 El archivo `CNAME` contiene `portafolio.tu.ia.ve`. El subdominio está apuntado a
-GitHub Pages desde Cloudflare.
+GitHub Pages desde Cloudflare y se sirve con HTTPS. La URL técnica anterior
+(`consorcioweb.github.io/Ruleta-de-las-Ideas/`) ya no está activa.
 
 ## Cómo abrirla
 
