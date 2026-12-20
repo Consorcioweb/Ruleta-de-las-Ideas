@@ -25,7 +25,7 @@ const CONFIGURACION = {
   coloresSectores: ["#76192c", "#0c2b26"],
 
   // Lista de sectores. Edita nombre, etiqueta y URL libremente.
-  // Lista sincronizada con los repositorios públicos de Consorcioweb (13).
+  // Lista sincronizada con los repositorios públicos de Consorcioweb (14).
   sectores: [
     {
       nombre: "365 Frases",
@@ -91,6 +91,11 @@ const CONFIGURACION = {
       nombre: "La Ruleta de las Ideas",
       etiqueta: "Ruleta CW",
       url: "https://portafolio.tu.ia.ve/"
+    },
+    {
+      nombre: "La Ruleta de la Grandeza · Lewis Howes",
+      etiqueta: "Grandeza",
+      url: "https://lewishowes.tu.ia.ve/"
     }
   ]
 };
