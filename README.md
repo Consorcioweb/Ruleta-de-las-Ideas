@@ -35,8 +35,8 @@ GitHub Pages desde Cloudflare y se sirve con HTTPS. La URL técnica anterior
 
 ## Acceso directo horizontal
 
-Debajo de la ruleta hay una lista horizontal con las 15 páginas de los
-repositorios públicos de Consorcioweb. Las flechas laterales desplazan el
+Debajo de la ruleta hay una lista horizontal con las 16 páginas de los
+proyectos públicos de Consorcioweb. Las flechas laterales desplazan el
 carrusel y, al pulsar una tarjeta, esa página se selecciona directamente (sin
 girar). La ruleta se alinea con el sector elegido y aparece el botón para abrir
 la página.
