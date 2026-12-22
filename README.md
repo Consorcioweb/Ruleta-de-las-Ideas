@@ -7,10 +7,13 @@ No usa frameworks, CDN ni instalaciones externas.
 
 - Sitio: https://portafolio.tu.ia.ve/
 - Repositorio: https://github.com/Consorcioweb/Ruleta-de-las-Ideas
+- Respaldo directo en el VPS: http://173.212.233.217:8095/
 
-El archivo `CNAME` contiene `portafolio.tu.ia.ve`. El subdominio está apuntado a
-GitHub Pages desde Cloudflare y se sirve con HTTPS. La URL técnica anterior
-(`consorcioweb.github.io/Ruleta-de-las-Ideas/`) ya no está activa.
+El dominio se sirve desde el VPS (nginx en el puerto 8095, detrás de Traefik)
+a través de Cloudflare, con certificado Let's Encrypt en el origen. El
+repositorio de GitHub conserva el código fuente; GitHub Pages ya no alimenta el
+dominio público. El archivo `CNAME` se mantiene por compatibilidad con la
+configuración anterior.
 
 ## Cómo abrirla
 
