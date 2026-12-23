@@ -25,7 +25,7 @@ const CONFIGURACION = {
   coloresSectores: ["#76192c", "#0c2b26"],
 
   // Lista de sectores. Edita nombre, etiqueta y URL libremente.
-  // Lista sincronizada con los proyectos públicos de Consorcioweb (16).
+  // Lista sincronizada con los proyectos públicos de Consorcioweb (17).
   sectores: [
     {
       nombre: "365 Frases",
@@ -106,6 +106,11 @@ const CONFIGURACION = {
       nombre: "La Ruleta de la Gata · La gata de Schrödinger",
       etiqueta: "La Gata",
       url: "https://lagata.tu.ia.ve/"
+    },
+    {
+      nombre: "La Ruleta de Cachetada · CACHETADA",
+      etiqueta: "Cachetada",
+      url: "https://cachetada.tu.ia.ve/"
     }
   ]
 };
