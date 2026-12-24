@@ -25,7 +25,7 @@ const CONFIGURACION = {
   coloresSectores: ["#76192c", "#0c2b26"],
 
   // Lista de sectores. Edita nombre, etiqueta y URL libremente.
-  // Lista sincronizada con los proyectos públicos de Consorcioweb (17).
+  // Lista sincronizada con los proyectos públicos de Consorcioweb (16).
   sectores: [
     {
       nombre: "365 Frases",
@@ -61,11 +61,6 @@ const CONFIGURACION = {
       nombre: "Ley de Delitos Informáticos · nueva versión",
       etiqueta: "Delitos v2",
       url: "https://consorcioweb.github.io/leydelitos/"
-    },
-    {
-      nombre: "Azar Video",
-      etiqueta: "Azar Video",
-      url: "https://consorcioweb.github.io/Azar-Video/"
     },
     {
       nombre: "Aprendemos Juntos",
