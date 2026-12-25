@@ -25,21 +25,21 @@ const CONFIGURACION = {
   coloresSectores: ["#76192c", "#0c2b26"],
 
   // Lista de sectores. Edita nombre, etiqueta y URL libremente.
-  // Lista sincronizada con los proyectos públicos de Consorcioweb (16).
+  // Lista sincronizada con los proyectos públicos de Consorcioweb (22).
   sectores: [
     {
       nombre: "365 Frases",
-      etiqueta: "365 Frases",
+      etiqueta: "Frases",
       url: "https://consorcioweb.github.io/365-Frases/"
     },
     {
       nombre: "Cartelera",
-      etiqueta: "Cartelera",
+      etiqueta: "Cine",
       url: "https://consorcioweb.github.io/Cartelera/"
     },
     {
       nombre: "Código QR",
-      etiqueta: "Código QR",
+      etiqueta: "QR",
       url: "https://consorcioweb.github.io/Codigo-QR/"
     },
     {
@@ -49,7 +49,7 @@ const CONFIGURACION = {
     },
     {
       nombre: "Ley de Antecedentes Penales",
-      etiqueta: "Antecedentes",
+      etiqueta: "Penales",
       url: "https://consorcioweb.github.io/Ley-de-Antecendentes-Penales/"
     },
     {
@@ -64,7 +64,7 @@ const CONFIGURACION = {
     },
     {
       nombre: "Aprendemos Juntos",
-      etiqueta: "Aprendemos",
+      etiqueta: "Aprende",
       url: "https://consorcioweb.github.io/AzarAprendamosJuntos/"
     },
     {
@@ -74,7 +74,7 @@ const CONFIGURACION = {
     },
     {
       nombre: "Perfil de MercadoLibre Venezuela",
-      etiqueta: "Perfil ML",
+      etiqueta: "Perfil",
       url: "https://consorcioweb.github.io/perfil/"
     },
     {
@@ -84,7 +84,7 @@ const CONFIGURACION = {
     },
     {
       nombre: "La Ruleta de las Ideas",
-      etiqueta: "Ruleta CW",
+      etiqueta: "Ideas",
       url: "https://portafolio.tu.ia.ve/"
     },
     {
@@ -94,7 +94,7 @@ const CONFIGURACION = {
     },
     {
       nombre: "La Ruleta filosófica · Roxana Kreimer",
-      etiqueta: "Filosófica",
+      etiqueta: "Filosofía",
       url: "https://roxana.tu.ia.ve/"
     },
     {
@@ -106,6 +106,36 @@ const CONFIGURACION = {
       nombre: "La Ruleta de Cachetada · CACHETADA",
       etiqueta: "Cachetada",
       url: "https://cachetada.tu.ia.ve/"
+    },
+    {
+      nombre: "La Ruleta de Aladetres · Aprendizaje a través de la escucha",
+      etiqueta: "Aladetres",
+      url: "https://aladetres.tu.ia.ve/"
+    },
+    {
+      nombre: "La Ruleta de El Angelito · Inventos, experimentos y reparaciones",
+      etiqueta: "Angelito",
+      url: "https://elangelito.tu.ia.ve/"
+    },
+    {
+      nombre: "La Ruleta de The Diary Of A CEO · Steven Bartlett",
+      etiqueta: "Diary",
+      url: "https://thediaryofaceo.tu.ia.ve/"
+    },
+    {
+      nombre: "La Ruleta digital · DW Tecnología y mundo digital",
+      etiqueta: "DW Tech",
+      url: "https://dwtecnologia.tu.ia.ve/"
+    },
+    {
+      nombre: "La Ruleta de Tengo un Plan",
+      etiqueta: "TengoPlan",
+      url: "https://tengounplan.tu.ia.ve/"
+    },
+    {
+      nombre: "La Ruleta de InvernovAH · Álvaro H. Jarque",
+      etiqueta: "Invernov",
+      url: "https://invernovah.tu.ia.ve/"
     }
   ]
 };
@@ -499,7 +529,9 @@ function dibujarRuleta(angulo) {
   const rSectores = R * 0.866;
   const rInterior = R * 0.248;
   const rNumeros = R * 0.812;
-  const rEtiquetas = R * 0.57;
+  // Con muchos sectores acercamos las etiquetas al borde para aprovechar
+  // un arco mayor y mantener los nombres legibles.
+  const rEtiquetas = R * (TOTAL_SECTORES > 18 ? 0.67 : 0.57);
 
   contexto.clearRect(0, 0, tamano, tamano);
 
@@ -641,10 +673,10 @@ function dibujarRuleta(angulo) {
   /* --- Etiquetas y números de cada sector --- */
   // Con más de doce sectores reducimos ligeramente la tipografía para que
   // los nombres sigan cabiendo dentro de cada cuña.
-  const factorEtiqueta = TOTAL_SECTORES > 12 ? 0.036 : 0.041;
-  const fuenteEtiqueta = `700 ${Math.max(8.5, R * factorEtiqueta)}px "Trebuchet MS", "Segoe UI", sans-serif`;
+  const factorEtiqueta = TOTAL_SECTORES > 18 ? 0.0295 : TOTAL_SECTORES > 12 ? 0.036 : 0.041;
+  const fuenteEtiqueta = `700 ${Math.max(7.2, R * factorEtiqueta)}px "Trebuchet MS", "Segoe UI", sans-serif`;
   const fuenteNumero = `700 ${Math.max(9, R * 0.034)}px Georgia, "Times New Roman", serif`;
-  const anchoMaximoEtiqueta = Math.min(R * 0.285, ANGULO_SECTOR * rEtiquetas * 0.86);
+  const anchoMaximoEtiqueta = Math.min(R * 0.285, ANGULO_SECTOR * rEtiquetas * 0.9);
 
   for (let i = 0; i < TOTAL_SECTORES; i += 1) {
     const centro = angulo + i * ANGULO_SECTOR + ANGULO_SECTOR / 2;
