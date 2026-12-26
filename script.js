@@ -25,7 +25,7 @@ const CONFIGURACION = {
   coloresSectores: ["#76192c", "#0c2b26"],
 
   // Lista de sectores. Edita nombre, etiqueta y URL libremente.
-  // Lista sincronizada con los proyectos públicos de Consorcioweb (22).
+  // Lista sincronizada con los proyectos públicos de Consorcioweb (26).
   sectores: [
     {
       nombre: "365 Frases",
@@ -136,6 +136,26 @@ const CONFIGURACION = {
       nombre: "La Ruleta de InvernovAH · Álvaro H. Jarque",
       etiqueta: "Invernov",
       url: "https://invernovah.tu.ia.ve/"
+    },
+    {
+      nombre: "La Ruleta de Farwell Investor",
+      etiqueta: "Farwell",
+      url: "https://farwellinvestor.tu.ia.ve/"
+    },
+    {
+      nombre: "La Ruleta de MrBeast",
+      etiqueta: "MrBeast",
+      url: "https://mrbeast.tu.ia.ve/"
+    },
+    {
+      nombre: "La Ruleta de Euge Oller",
+      etiqueta: "Euge",
+      url: "https://eugeoller.tu.ia.ve/"
+    },
+    {
+      nombre: "La Ruleta de la Longevidad · Dr. La Rosa",
+      etiqueta: "La Rosa",
+      url: "https://drlarosa.tu.ia.ve/"
     }
   ]
 };

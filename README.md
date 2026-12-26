@@ -38,7 +38,7 @@ configuración anterior.
 
 ## Acceso directo horizontal
 
-Debajo de la ruleta hay una lista horizontal con las 22 páginas de los
+Debajo de la ruleta hay una lista horizontal con las 26 páginas de los
 proyectos públicos de Consorcioweb. Las flechas laterales desplazan el
 carrusel y, al pulsar una tarjeta, esa página se selecciona directamente (sin
 girar). La ruleta se alinea con el sector elegido y aparece el botón para abrir
